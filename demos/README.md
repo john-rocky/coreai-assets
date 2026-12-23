@@ -62,7 +62,7 @@ pocket-tts was ported by [Rahul Rachuri](https://github.com/RahulRachuri)
 ([zoo PR #12](https://github.com/john-rocky/coreai-model-zoo/pull/12)), and the G2P argument the
 clip demonstrates is his, from the request thread that started the port.
 
-Rebuild it: `make_compare_video2.py` in the zoo's scratch tooling renders every frame from the
+Every frame is rendered from the
 wavs, so the waveform is the real envelope and the transcript types at the playhead.
 
 ## `eg2-transcribe-coreai-mac-20261014.mp4` (12 s)
